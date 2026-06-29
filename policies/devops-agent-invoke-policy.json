@@ -1,0 +1,14 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "InvokeTrustedAdvisorMcp",
+      "Effect": "Allow",
+      "Action": [
+        "lambda:InvokeFunction",
+        "lambda:InvokeFunctionUrl"
+      ],
+      "Resource": "arn:aws:lambda:YOUR-REGION:YOUR-ACCOUNT-ID:function:trusted-advisor-mcp"
+    }
+  ]
+}
